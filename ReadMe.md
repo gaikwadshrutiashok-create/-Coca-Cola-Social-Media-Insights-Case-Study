@@ -52,4 +52,4 @@ This case study analyzes **Coca-Cola’s strategic use of social media insights*
 
 ---
 
-⭐ *This project demonstrates business analyst skills in social listening, data storytelling, and actionable insights for enterprise decision-making.*  
+ 
